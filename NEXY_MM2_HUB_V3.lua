@@ -10,7 +10,7 @@
 --=============================================================================
 -- CONFIGURATION
 --=============================================================================
-local ICON_IMAGE_ID = "YOUR_IMAGE_ID_HERE"      -- Replace with your uploaded decal ID
+local ICON_IMAGE_ID = "109141869707579"         -- Replace with your uploaded decal ID
 local REQUIRED_KEY = "NEXYV3"                   -- Set your key here (Keyless Mode always works too)
 local ALLOW_KEYLESS = true                      -- Allow skipping key with one click
 local SHOW_INTRO_ANIMATION = true               -- Set false to skip boot animation
